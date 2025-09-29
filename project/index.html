@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EasyEnglish — Басты бет</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+</head>
+<body>
+  
+  <nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" data-i18n="nav_home">Басты бет</a>
+    <a href="lesson1.html">Lesson 1</a>
+    <a href="lesson2.html">Lesson 2</a>
+    <a href="results.html" data-i18n="btn_results">My Results</a>
+
+    <div class="lang-switch">
+      <button class="lang-btn" data-lang="kk" onclick="setLang('kk')" aria-label="Қазақ тілі">KZ</button>
+      <button class="lang-btn" data-lang="ru" onclick="setLang('ru')" aria-label="Русский">RU</button>
+      <button class="lang-btn" data-lang="en" onclick="setLang('en')" aria-label="English">EN</button>
+    </div>
+  </div>
+  </nav>
+   
+   <div class="wrap">
+    <div class="card">
+      <h1 data-i18n="title">EasyEnglish — оқу және тәжірибе</h1>
+      <p class="lead" data-i18n="lead">
+        EasyEnglish сайтына қош келдіңіз! Мұнда жеңілдетілген мәтіндер мен көп таңдаулы тапсырмалар бар.
+      </p>
+
+      <div class="section textblock" data-i18n="howto">
+        <strong>Қалай қолдану керек:</strong>
+        <ol>
+          <li>Google арқылы кіріңіз (қалауыңызша), сонда прогресс сақталады.</li>
+          <li>Сабақты таңдаңыз (Lesson 1 / Lesson 2).</li>
+          <li>Мәтінді оқып, сұрақтарға жауап беріңіз.</li>
+          <li><em>Check Results</em> батырмасын басыңыз.</li>
+        </ol>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="lesson1.html" data-i18n="btn_l1">Lesson 1</a>
+        <a class="btn secondary" href="lesson2.html" data-i18n="btn_l2">Lesson 2</a>
+        <a class="btn" href="results.html" data-i18n="btn_results">My Results</a>
+      </div>
+
+      <p class="meta" data-i18n="meta">
+        EasyEnglish қазақ, орыс және ағылшын тілдерінде қолжетімді. Тілді жоғарыдағы жалаушалар арқылы ауыстырыңыз.
+      </p>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/auth.js"></script>
+</body>
+</html>
